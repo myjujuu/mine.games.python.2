@@ -1,1 +1,1 @@
-# mine.games.python.2
+# PYTHON--mine-games
